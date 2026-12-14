@@ -3019,7 +3019,6 @@ a.si-ask:hover { transform: translateY(-2px); box-shadow: 0 14px 30px rgba(0,0,0
   .si-mx-h, .si-mx-r { grid-template-columns: minmax(0,1fr) repeat(3, 56px); }
   .si-mx-h span:not(:first-child) { font-size: .6rem; letter-spacing: .04em; }
 }
-.si-ic { width: 34px; height: 34px; color: var(--stg-a); padding: 6px; border-radius: 10px; background: var(--stg-soft); box-sizing: content-box; }
 
 /* ============================================================
    LIT REVIEW — evidence workbook · CLAIM DEV — anatomy + ladder
