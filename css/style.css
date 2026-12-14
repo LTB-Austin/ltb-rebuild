@@ -2734,7 +2734,7 @@ body.stage-studio {
 }
 
 
-/* ---- Science Index: the answer comparison ---- */
+/* ---- AI Index: the answer comparison ---- */
 .ans2 { display: grid; grid-template-columns: 1fr 1.08fr; gap: 22px; align-items: start; }
 @media (max-width: 900px){ .ans2 { grid-template-columns: 1fr; } }
 .ans { background: #fff; border: 1px solid #e4e4e6; border-radius: 18px; padding: 24px; }

@@ -51,6 +51,16 @@
       "source": "/influencer-science-kit.html",
       "destination": "/studio",
       "permanent": true
+    },
+    {
+      "source": "/science-index",
+      "destination": "/ai-index",
+      "permanent": true
+    },
+    {
+      "source": "/science-index.html",
+      "destination": "/ai-index",
+      "permanent": true
     }
   ],
   "rewrites": [

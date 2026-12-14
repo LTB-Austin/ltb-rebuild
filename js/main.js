@@ -1074,7 +1074,7 @@
     studio:{ svc: "Science Studio™",       name: "Science Studio™", why: "Produce it — video, social, and beyond." },
     moa:   { svc: "Science Studio™",       name: "MOA Moment™",  why: "Your mechanism of action, shown in seconds." },
     a2e:   { svc: "Science Studio™",       name: "Ad-to-Education Sequence™", why: "From a scroll-stopping hook to the deep explainer." },
-    index: { svc: "Science Intelligence™", name: "Science Index™", why: "Publish the evidence so AI assistants and search can find it and recommend you." },
+    index: { svc: "Science Intelligence™", name: "AI Index™", why: "Publish the evidence so AI assistants and search can find it and recommend you." },
     carousel: { svc: "Science Studio™",    name: "Science Carousel™", why: "Six product-page images, each with one job." },
     custom: { svc: "Science Intelligence™", name: "Custom project", why: "Scoped to your question, from formula options to a competitor&#8217;s evidence." }
   };
