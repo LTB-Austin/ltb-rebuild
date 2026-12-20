@@ -1,0 +1,11 @@
+/* Science Intelligence page only */
+.asks{border-top:2px solid #fff}
+.asks>div{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:14px clamp(30px,6vw,120px);align-items:baseline;padding:clamp(20px,2.2vw,40px) 0;border-bottom:1px solid rgba(255,255,255,.28)}
+.asks b{font-size:clamp(1.3rem,2.2vw,2.8rem);font-weight:600;letter-spacing:-.02em;line-height:1.14;text-wrap:balance}
+.asks span{font-size:clamp(1rem,1.25vw,1.45rem);font-weight:400;line-height:1.45;opacity:.82}
+.svc.four{grid-template-columns:repeat(4,minmax(0,1fr))}
+.svc.four img{height:clamp(18px,1.9vw,38px)}
+.svc.four p{font-size:clamp(1rem,1.2vw,1.4rem)}
+.svc a.custom{background-image:var(--g-intel);color:#fff;box-shadow:none}
+.svc a.custom h3{font-size:clamp(1.4rem,1.95vw,2.4rem);font-weight:700;letter-spacing:-.025em;line-height:1}
+@media(max-width:900px){.asks>div,.svc.four{grid-template-columns:1fr}}

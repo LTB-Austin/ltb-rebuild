@@ -1470,3 +1470,15 @@
     });
   });
 })();
+
+/* ---------- THEME V2: menu tucks away on scroll down, returns on scroll up ---------- */
+(function(){
+  var nav=document.querySelector('.nav'); if(!nav) return;
+  var last=window.scrollY;
+  window.addEventListener('scroll',function(){
+    var y=window.scrollY;
+    if(document.body.classList.contains('nav-open')||document.querySelector('.nav-links.open')){nav.classList.remove('away');last=y;return;}
+    if(y>last+6&&y>400) nav.classList.add('away'); else if(y<last-6||y<400) nav.classList.remove('away');
+    last=y;
+  },{passive:true});
+})();

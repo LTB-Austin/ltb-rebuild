@@ -9,8 +9,6 @@
 <link rel="apple-touch-icon" href="assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
 <link rel="canonical" href="https://lettherebe.com/engine">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Let There Be">
@@ -34,184 +32,88 @@
   gtag('js', new Date());
   gtag('config', 'G-LLBQH2HWPL');
 </script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/v3.css">
+<link rel="stylesheet" href="css/p-story.css">
 </head>
-<body>
-
+<body class="p-engine">
 <a class="skip-link" href="#main">Skip to content</a>
-
-<header class="nav">
-  <div class="nav-inner">
-    <a class="nav-logo" href="index.html"><img src="assets/logo-left.png" alt="Let There Be — Science Marketing"></a>
-    <button class="nav-toggle" aria-label="Menu" aria-controls="mnav"><span></span></button>
-    <ul class="nav-links">
-      <li><a href="index.html">Home</a></li>
-      <li class="has-dropdown has-mega">
-        <a class="mega-toplabel" tabindex="0" aria-haspopup="true">Science Marketing Engine</a>
-        <div class="dropdown mega">
-          <div class="mega-inner">
-            <div class="mega-tiles">
-              <a class="mega-tile mega-overview" href="engine.html"><span class="mega-step" aria-hidden="true"></span><span class="mega-tname">Overview</span></a>
-              <a class="mega-tile" href="science-intelligence.html" data-mp="mp-int"><span class="mega-step">01</span><span class="mega-tname">Science Intelligence™</span></a>
-              <a class="mega-tile" href="science-story.html" data-mp="mp-story"><span class="mega-step">02</span><span class="mega-tname">Science Story™</span></a>
-              <a class="mega-tile" href="studio.html" data-mp="mp-studio"><span class="mega-step">03</span><span class="mega-tname">Science Studio™</span></a>
-            </div>
-            <div class="mega-preview">
-              <div class="mega-pane" id="mp-int">
-                <p>AI-powered lit reviews and claim development — surfacing the strong science and the new claims it supports.</p>
-                <div class="mega-sublinks"><a href="lit-review.html">Lit Review™</a><a href="claim-dev.html">Claim Dev™</a><a href="ai-index.html">AI Index™</a></div>
-                <a class="mega-explore" href="science-intelligence.html">Explore Science Intelligence™ →</a>
-              </div>
-              <div class="mega-pane" id="mp-story">
-                <p>We turn your science and claims into creative concepts — tested with consumers before anything is produced.</p>
-                <a class="mega-explore" href="science-story.html">Explore Science Story™ →</a>
-              </div>
-              <div class="mega-pane" id="mp-studio">
-                <p>Bringing the story to life — video, social, education, infographics, and beyond.</p>
-                <div class="mega-sublinks"><a href="moa-moment.html">MOA Moment™</a><a href="science-carousel.html">Science Carousel™</a><a href="ad-to-education.html">Ad-to-Education Sequence™</a></div>
-                <a class="mega-explore" href="studio.html">Explore Science Studio™ →</a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </li>
-      <li><a href="work.html">Case Studies</a></li>
-      <li class="has-dropdown">
-        <a href="about.html">About</a>
-        <ul class="dropdown">
-          <li><a href="about.html#team">Our People</a></li>
-          <li><a href="initiatives.html">Initiatives</a></li>
-        <li><a href="careers.html">Careers</a></li>
-        </ul>
-      </li>
-      <li><a class="nav-cta" href="contact.html">Get Started</a></li>
-    </ul>
-  </div>
+<header class="nav" id="nav">
+  <a href="index.html"><img src="assets/logo-left.png" alt="Let There Be — Science Marketing"></a>
+  <button class="navt" id="navt" type="button" aria-label="Menu"></button>
+  <ul>
+    <li class="has-dd"><a href="engine.html">Science Marketing Engine</a>
+      <div class="dd dd-wide">
+        <div><a class="dd-h" href="science-intelligence.html">Science Intelligence&#8482;</a><a href="lit-review.html">Lit Review&#8482;</a><a href="claim-dev.html">Claim Dev&#8482;</a><a href="ai-index.html">AI Index&#8482;</a></div>
+        <div><a class="dd-h" href="science-story.html">Science Story&#8482;</a><a href="science-story-testing.html">Testing by Persuadable Research&#8482;</a></div>
+        <div><a class="dd-h" href="studio.html">Science Studio&#8482;</a><a href="moa-moment.html">MOA Moment&#8482;</a><a href="science-carousel.html">Science Carousel&#8482;</a><a href="ad-to-education.html">Ad-to-Education Sequence&#8482;</a></div>
+        <a class="dd-foot" href="regcheck.html"><b>RegCheck&#8482;</b><span>The compliance layer under every stage</span><i aria-hidden="true">&#8594;</i></a>
+      </div>
+    </li>
+    <li><a href="studio.html#videos">Videos</a></li>
+    <li><a href="work.html">Case Studies</a></li>
+    <li class="has-dd"><a href="about.html">About</a>
+      <div class="dd"><div><a href="about.html#team">Our People</a><a href="initiatives.html">Initiatives</a><a href="careers.html">Careers</a></div></div>
+    </li>
+    <li><a class="cta" href="contact.html">Get Started</a></li>
+  </ul>
 </header>
-
 <main id="main">
-
-<section class="page-hero">
-  <div class="blob-stage blob-hero" data-blob="peanut" data-palette="1"></div>
-  <div class="wrap">
-    <h1 class="wordmark-h1 reveal reveal-d1"><img class="hero-wordmark" src="assets/wordmarks/science-marketing-engine.png" alt="Science Marketing Engine"></h1>
-    <hr class="divider reveal mt-2 mb-2">
-    <p class="hero-sub lead reveal reveal-d2">Three services, one pipeline — built to work together.</p>
+<section class="ph split-top">
+  <h1 class="logo-h rv"><img src="assets/wordmarks/science-marketing-engine.png" alt="The Science Marketing Engine&#8482;"></h1>
+  <p class="lede rv">How we turn the science behind your product into claims, a story and content that sell it. Use one stage or all three.</p>
+</section>
+<section class="engine" style="padding-top:0">
+  <div class="eng-unit rv"><div class="doors eng-cols"><a class="door intel rv" href="science-intelligence.html" aria-label="Science Intelligence"><div class="door-top"><span>Prove</span><span>01</span></div><img class="wm" src="assets/wordmarks/science-intelligence.png" alt="Science Intelligence&#8482;"><h3>Solve your biggest problems with your science.</h3><p>Science Intelligence&#8482; works through the science behind your product: everything published on your ingredients, new claims nobody else on the shelf is making, a hard look at a competitor&#8217;s claim, and making sure AI assistants recommend you.</p><span class="go">Explore <i>&#8594;</i></span></a><a class="door story rv" href="science-story.html" aria-label="Science Story"><div class="door-top"><span>Persuade</span><span>02</span></div><img class="wm" src="assets/wordmarks/science-story.png" alt="Science Story&#8482;"><h3>The best way to take your science to consumers.</h3><p>Science Story&#8482; finds the best way to take your science to consumers: an idea creative enough to stand out, simple enough to remember and built on claims you can prove. It&#8217;s tested with real shoppers before you spend on production.</p><span class="go">Explore <i>&#8594;</i></span></a><a class="door studio rv" href="studio.html" aria-label="Science Studio"><div class="door-top"><span>Produce</span><span>03</span></div><img class="wm" src="assets/wordmarks/science-studio.png" alt="Science Studio&#8482;"><h3>Content that shows your science at work.</h3><p>Science Studio&#8482; is our in-house team of artists, designers and animators. It makes everything from a few seconds of mechanism-of-action animation to national TV spots, Amazon product pages, social content and HCP education, all built from your science.</p><span class="go">Explore <i>&#8594;</i></span></a></div>
+  <a class="eng-base" href="regcheck.html"><img src="assets/wordmarks/regcheck.png" alt="RegCheck&#8482;"><p>Runs under all three. Every claim, script and idea is checked against your brand&#8217;s rules before it reaches review.</p><span class="go">Explore <i>&#8594;</i></span></a>
   </div>
 </section>
-
-<section>
-  <div class="wrap">
-    <h2 class="reveal reveal-d1 mb-1"><span class="hs">Science leads.</span> <span class="hs">Creativity amplifies.</span></h2>
-    <p class="lead reveal reveal-d1 mt-2">Most work bolts science onto creative after the idea is locked — so it looks good in the pitch but turns fragile in MLR, on the shelf, and against the competition. We flip the order. The science comes first and sets the strategy; creativity makes it move. The result is a story that's defensible everywhere it has to perform.</p>
+<section class="sec dark">
+  <div class="sec-head"><h2 class="rv">One brand, all three stages.</h2><a class="btn ghost rv" href="case-nexium-24hr.html">Read the case study &#8594;</a></div>
+  <div class="en-case" data-stagger>
+    <div class="rv"><span class="eyebrow">Prove</span><img class="en-wm" src="assets/wordmarks/science-intelligence.png" alt="Science Intelligence&#8482;"><p>We found that many people with frequent heartburn were using antacids and H2s, products intended only for occasional heartburn.</p></div>
+    <div class="rv"><span class="eyebrow">Persuade</span><img class="en-wm" src="assets/wordmarks/science-story.png" alt="Science Story&#8482;"><p>We turned that into a bold new claim, approved by brand, medical, legal and regulatory: antacids and H2s can&#8217;t treat frequent heartburn.</p></div>
+    <div class="rv"><span class="eyebrow">Produce</span><img class="en-wm" src="assets/wordmarks/science-studio.png" alt="Science Studio&#8482;"><p>We made a video ad for paid media and an education video for the product page on Amazon.</p></div>
+  </div>
+  <div class="en-res" data-stagger>
+    <img class="rv" src="assets/clients/nexium-black.png" alt="Nexium 24HR">
+    <div class="rv"><b>+133%</b><span>return on ad spend</span></div>
+    <div class="rv"><b>+60%</b><span>conversion rate</span></div>
+    <div class="rv"><b>+42%</b><span>new-to-brand sales</span></div>
   </div>
 </section>
-
-<section>
-  <div class="wrap">
-    <hr class="divider mb-3">
-    <h2 class="reveal reveal-d1 mb-1"><span class="hs">One engine.</span> <span class="hs">Three services.</span> <span class="hs">Built to work together.</span></h2>
-    <p class="lead reveal reveal-d1 mb-2" style="max-width:none"><strong>Prove</strong> it, <strong>persuade</strong> with it, <strong>produce</strong> it — Science Intelligence, Science Story, and Science Studio.</p>
-    <div class="svc-flow mt-2">
-      <div class="card svc-int reveal">
-        <span class="svc-num" aria-hidden="true"><svg viewBox="0 0 46 46"><defs><linearGradient id="svcg01" x1="4" y1="6" x2="42" y2="40" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#94CAB4"/><stop offset=".2" stop-color="#7FB6CC"/><stop offset=".4" stop-color="#7C82A1"/><stop offset=".54" stop-color="#8C6C8F"/><stop offset=".7" stop-color="#D84B40"/><stop offset=".86" stop-color="#E66E52"/><stop offset="1" stop-color="#EC986F"/></linearGradient></defs><circle class="sg-ring" cx="23" cy="23" r="21" fill="none" stroke="rgba(12,13,16,.28)" stroke-width="2"/><circle class="sg-fill" cx="23" cy="23" r="23" fill="url(#svcg01)"/><text class="sg-txt" x="23" y="23" text-anchor="middle" dominant-baseline="central">01</text></svg></span>
-        <span class="svc-p">Proof</span>
-        <h3>Science Intelligence™</h3>
-        <p>Uncover scientific potential with AI-powered <a href="lit-review.html">literature reviews</a> and <a href="claim-dev.html">claim development</a> — the rigor of a research team, in weeks instead of years.</p>
-        <p class="mt-2"><a class="card-more" style="text-decoration:none" href="science-intelligence.html">Explore Science Intelligence →</a></p>
-      </div>
-      <span class="svc-arrow" aria-hidden="true"></span>
-      <div class="card svc-story reveal reveal-d1">
-        <span class="svc-num" aria-hidden="true"><svg viewBox="0 0 46 46"><defs><linearGradient id="svcg02" x1="4" y1="6" x2="42" y2="40" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#94CAB4"/><stop offset=".2" stop-color="#7FB6CC"/><stop offset=".4" stop-color="#7C82A1"/><stop offset=".54" stop-color="#8C6C8F"/><stop offset=".7" stop-color="#D84B40"/><stop offset=".86" stop-color="#E66E52"/><stop offset="1" stop-color="#EC986F"/></linearGradient></defs><circle class="sg-ring" cx="23" cy="23" r="21" fill="none" stroke="rgba(12,13,16,.28)" stroke-width="2"/><circle class="sg-fill" cx="23" cy="23" r="23" fill="url(#svcg02)"/><text class="sg-txt" x="23" y="23" text-anchor="middle" dominant-baseline="central">02</text></svg></span>
-        <span class="svc-p">Persuade</span>
-        <h3>Science Story™</h3>
-        <p>Transform complex science into clear, concise storylines — creative directions tested with consumers before anything goes to production.</p>
-        <p class="mt-2"><a class="card-more" style="text-decoration:none" href="science-story.html">Explore Science Story™ →</a></p>
-      </div>
-      <span class="svc-arrow" aria-hidden="true"></span>
-      <div class="card svc-studio reveal reveal-d2">
-        <span class="svc-num" aria-hidden="true"><svg viewBox="0 0 46 46"><defs><linearGradient id="svcg03" x1="4" y1="6" x2="42" y2="40" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#94CAB4"/><stop offset=".2" stop-color="#7FB6CC"/><stop offset=".4" stop-color="#7C82A1"/><stop offset=".54" stop-color="#8C6C8F"/><stop offset=".7" stop-color="#D84B40"/><stop offset=".86" stop-color="#E66E52"/><stop offset="1" stop-color="#EC986F"/></linearGradient></defs><circle class="sg-ring" cx="23" cy="23" r="21" fill="none" stroke="rgba(12,13,16,.28)" stroke-width="2"/><circle class="sg-fill" cx="23" cy="23" r="23" fill="url(#svcg03)"/><text class="sg-txt" x="23" y="23" text-anchor="middle" dominant-baseline="central">03</text></svg></span>
-        <span class="svc-p">Produce</span>
-        <h3>Science Studio™</h3>
-        <p>Content that converts — <a href="moa-moment.html">MOA Moment™</a>, , <a href="ad-to-education.html">Ad-to-Education Sequence™</a>, plus video, social, and beyond.</p>
-        <p class="mt-2"><a class="card-more" style="text-decoration:none" href="studio.html">Explore the Studio →</a></p>
-      </div>
+<section class="sec en-start">
+  <div class="sec-head"><h2 class="rv">Find where to start.</h2><p class="rv">Pick what sounds like you. Under each one is what you&#8217;d need from us to get there.</p></div>
+  <div class="ngrid" data-stagger>
+    <div class="ngroup intel rv">
+      <header><span class="eyebrow">Prove</span><img src="assets/wordmarks/science-intelligence.png" alt="Science Intelligence&#8482;"></header>
+      <a href="claim-dev.html"><span><b>We need new claims</b><small>Lit Review&#8482;, then Claim Dev&#8482;</small></span><i>&#8594;</i></a><a href="science-intelligence.html"><span><b>A competitor&#8217;s claim looks wrong</b><small>A custom project, then Claim Dev&#8482;</small></span><i>&#8594;</i></a><a href="science-intelligence.html"><span><b>We&#8217;re weighing a new formula</b><small>A custom project, then Lit Review&#8482; and Claim Dev&#8482;</small></span><i>&#8594;</i></a><a href="ai-index.html"><span><b>AI assistants get our product wrong</b><small>Lit Review&#8482;, Claim Dev&#8482;, then AI Index&#8482;</small></span><i>&#8594;</i></a>
+    </div>
+    <div class="ngroup story rv">
+      <header><span class="eyebrow">Persuade</span><img src="assets/wordmarks/science-story.png" alt="Science Story&#8482;"></header>
+      <a href="science-story.html"><span><b>Our message isn&#8217;t resonating</b><small>Claims, then a Science Story&#8482;</small></span><i>&#8594;</i></a><a href="science-story.html"><span><b>We want to reach a new audience</b><small>Claims, then a Science Story&#8482;</small></span><i>&#8594;</i></a><a href="science-story.html"><span><b>We&#8217;re repositioning the brand</b><small>Claims, then a Science Story&#8482;</small></span><i>&#8594;</i></a><a href="science-story-testing.html"><span><b>We want to test ideas before we spend</b><small>A Science Story&#8482; with consumer testing</small></span><i>&#8594;</i></a>
+    </div>
+    <div class="ngroup studio rv">
+      <header><span class="eyebrow">Produce</span><img src="assets/wordmarks/science-studio.png" alt="Science Studio&#8482;"></header>
+      <a href="moa-moment.html"><span><b>We need to show how it works</b><small>Claims, a story, then a MOA Moment&#8482;</small></span><i>&#8594;</i></a><a href="science-carousel.html"><span><b>Our product page isn&#8217;t converting</b><small>Claims, a story, then a Science Carousel&#8482;</small></span><i>&#8594;</i></a><a href="ad-to-education.html"><span><b>Our ads get clicks but not sales</b><small>Claims, a story, then an Ad-to-Education Sequence&#8482;</small></span><i>&#8594;</i></a><a href="studio.html"><span><b>We need social and creator content</b><small>Claims, a story, then Science Studio&#8482;</small></span><i>&#8594;</i></a>
     </div>
   </div>
+  <div class="needs-foot rv"><span>Most brands run all three stages. You can start wherever you are.</span><a class="btn dark" href="contact.html">Start the conversation &#8594;</a></div>
 </section>
-
-<section>
-  <div class="wrap">
-    <hr class="divider mb-3">
-    <span class="label reveal">How It Fits Together</span>
-    <h2 class="reveal reveal-d1 mb-1">What you need, and why.</h2>
-    <p class="lead reveal reveal-d1 mb-2">The engine runs as a pipeline — each stage produces exactly what the next one needs. Tell us what you're trying to do — and see exactly what you'd need from us to get there.</p>
-
-    <div class="emap2 reveal">
-      <p class="emap2-q">What are you trying to do?</p>
-      <div class="emap2-g"><span class="emap2-gl">Research and claims</span><div class="emap2-pills" role="group" aria-label="Research and claims"><button type="button" data-goal="claim">Launch a new claim</button><button type="button" data-goal="challenge">Challenge a competitor&#8217;s claim</button><button type="button" data-goal="whitespace">Find where you can win</button><button type="button" data-goal="defend">Defend a claim that&#8217;s being questioned</button><button type="button" data-goal="refresh">Refresh a tired claim set</button><button type="button" data-goal="mlr">Get claims through MLR faster</button><button type="button" data-goal="vet">Vet a new ingredient or acquisition</button><button type="button" data-goal="reform">Weigh a reformulation</button><button type="button" data-goal="ai">Improve what AI says about us</button></div></div><div class="emap2-g"><span class="emap2-gl">Story</span><div class="emap2-pills" role="group" aria-label="Story"><button type="button" data-goal="reposition">Reposition the brand</button><button type="button" data-goal="audience">Reach a new audience</button><button type="button" data-goal="campaign_idea">Find a tested campaign idea</button></div></div><div class="emap2-g"><span class="emap2-gl">Production</span><div class="emap2-pills" role="group" aria-label="Production"><button type="button" data-goal="moa">Explain your mechanism</button><button type="button" data-goal="amazon">Win on Amazon</button><button type="button" data-goal="a2e">Make an ad that also educates</button><button type="button" data-goal="social">Science-led social and creators</button><button type="button" data-goal="hcp">Educate HCPs and pharmacists</button><button type="button" data-goal="campaign">Run a full science-led campaign</button></div></div>
-      <div class="emap2-path" id="emap2-path" aria-live="polite"></div>
-    </div>
-    </div>
+<section class="end solo dark">
+  <h2 class="rv">Science marketing starts here.</h2>
+  <div class="end-row"><p class="rv">Start with a Lit Review&#8482;, a Claim Dev&#8482; sprint or the full engine.</p><div class="hero-cta rv"><a class="btn solid" href="contact.html">Get started &#8594;</a></div></div>
 </section>
-
-<section class="cta-band">
-  <div class="wrap">
-    <hr class="divider center mb-2">
-    <h2 class="reveal">Science marketing starts here.</h2>
-    <p class="reveal reveal-d1">Start with a Lit Review™, a Claim Dev™ sprint, or the full engine.</p>
-    <a class="btn reveal reveal-d2" href="contact.html">Get Started</a>
-  </div>
-</section>
-
 </main>
-
 <footer>
-  <div class="wrap">
-    <div class="footer-grid">
-      <div class="footer-logo">
-        <img src="assets/logo-left.png" alt="Let There Be — Science Marketing">
-        <p class="footer-tag">Science leads, creativity amplifies.</p>
-        <a class="footer-social" href="https://www.linkedin.com/company/let-there-be/" target="_blank" rel="noopener">LinkedIn ↗</a>
-      </div>
-      <div>
-        <h4>The Engine</h4>
-        <ul>
-          <li><a href="engine.html">Overview — The Model</a></li>
-          <li><a href="science-intelligence.html">Science Intelligence™</a></li>
-          <li><a href="science-story.html">Science Story™</a></li>
-          <li><a href="studio.html">Science Studio™</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Capabilities</h4>
-        <ul>
-          <li><a href="lit-review.html">Lit Review™</a></li>
-          <li><a href="claim-dev.html">Claim Dev™</a></li>
-          <li><a href="ai-index.html">AI Index™</a></li>
-          <li><a href="moa-moment.html">MOA Moment™</a></li>
-          <li><a href="science-carousel.html">Science Carousel™</a></li>
-          <li></li>
-          <li><a href="ad-to-education.html">Ad-to-Education Sequence™</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Company</h4>
-        <ul>
-          <li><a href="work.html">Case Studies</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="initiatives.html">Initiatives</a></li>
-          <li><a href="careers.html">Careers</a></li>
-          <li><a href="contact.html">Get Started</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="footer-legal">
-      <p>Science Story™, What's Your Science Story?™, Science Intelligence™, Science Studio™, MOA Moment™, Ad-to-Education Sequence™, Lit Review™, Claim Dev™, Science Carousel™, and AI Index™ are trademarks of Let There Be.</p>
-      <p>© <span data-year>2026</span> Let There Be. All Rights Reserved. — lettherebe.com</p>
-    </div>
+  <div class="f-grid">
+    <div><img src="assets/logo-left.png" alt="Let There Be — Science Marketing"><p>Science leads, creativity amplifies.</p><a href="https://www.linkedin.com/company/let-there-be/" target="_blank" rel="noopener">LinkedIn &#8599;</a></div>
+    <div><h4>The Engine</h4><a href="engine.html">Overview</a><a href="science-intelligence.html">Science Intelligence&#8482;</a><a href="science-story.html">Science Story&#8482;</a><a href="studio.html">Science Studio&#8482;</a><a href="regcheck.html">RegCheck&#8482;</a></div>
+    <div><h4>Capabilities</h4><a href="lit-review.html">Lit Review&#8482;</a><a href="claim-dev.html">Claim Dev&#8482;</a><a href="ai-index.html">AI Index&#8482;</a><a href="moa-moment.html">MOA Moment&#8482;</a><a href="science-carousel.html">Science Carousel&#8482;</a><a href="ad-to-education.html">Ad-to-Education Sequence&#8482;</a></div>
+    <div><h4>Company</h4><a href="studio.html#videos">Videos</a><a href="work.html">Case Studies</a><a href="about.html">About</a><a href="initiatives.html">Initiatives</a><a href="careers.html">Careers</a><a href="contact.html">Get Started</a></div>
   </div>
+  <div class="f-legal"><p>Science Story&#8482;, What&#8217;s Your Science Story?&#8482;, Science Intelligence&#8482;, Science Studio&#8482;, MOA Moment&#8482;, Ad-to-Education Sequence&#8482;, Lit Review&#8482;, Claim Dev&#8482;, Science Carousel&#8482;, AI Index&#8482; and RegCheck&#8482; are trademarks of Let There Be.</p><p>&#169; 2026 Let There Be. All Rights Reserved.</p></div>
 </footer>
-
-<script src="js/main.js"></script>
+<script src="js/v3.js"></script>
 </body>
 </html>

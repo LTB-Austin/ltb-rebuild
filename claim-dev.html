@@ -9,8 +9,6 @@
 <link rel="apple-touch-icon" href="assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
 <link rel="canonical" href="https://lettherebe.com/claim-dev">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Let There Be">
@@ -34,254 +32,105 @@
   gtag('js', new Date());
   gtag('config', 'G-LLBQH2HWPL');
 </script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/v3.css">
+<link rel="stylesheet" href="css/p-intel.css">
 </head>
-<body class="stage-intel">
-
+<body class="p-intel p-claim">
 <a class="skip-link" href="#main">Skip to content</a>
-
-<header class="nav">
-  <div class="nav-inner">
-    <a class="nav-logo" href="index.html"><img src="assets/logo-left.png" alt="Let There Be — Science Marketing"></a>
-    <button class="nav-toggle" aria-label="Menu" aria-controls="mnav"><span></span></button>
-    <ul class="nav-links">
-      <li><a href="index.html">Home</a></li>
-      <li class="has-dropdown has-mega">
-        <a class="mega-toplabel" tabindex="0" aria-haspopup="true">Science Marketing Engine</a>
-        <div class="dropdown mega">
-          <div class="mega-inner">
-            <div class="mega-tiles">
-              <a class="mega-tile mega-overview" href="engine.html"><span class="mega-step" aria-hidden="true"></span><span class="mega-tname">Overview</span></a>
-              <a class="mega-tile" href="science-intelligence.html" data-mp="mp-int"><span class="mega-step">01</span><span class="mega-tname">Science Intelligence™</span></a>
-              <a class="mega-tile" href="science-story.html" data-mp="mp-story"><span class="mega-step">02</span><span class="mega-tname">Science Story™</span></a>
-              <a class="mega-tile" href="studio.html" data-mp="mp-studio"><span class="mega-step">03</span><span class="mega-tname">Science Studio™</span></a>
-            </div>
-            <div class="mega-preview">
-              <div class="mega-pane" id="mp-int">
-                <p>AI-powered lit reviews and claim development — surfacing the strong science and the new claims it supports.</p>
-                <div class="mega-sublinks"><a href="lit-review.html">Lit Review™</a><a href="claim-dev.html">Claim Dev™</a><a href="ai-index.html">AI Index™</a></div>
-                <a class="mega-explore" href="science-intelligence.html">Explore Science Intelligence™ →</a>
-              </div>
-              <div class="mega-pane" id="mp-story">
-                <p>We turn your science and claims into creative concepts — tested with consumers before anything is produced.</p>
-                <a class="mega-explore" href="science-story.html">Explore Science Story™ →</a>
-              </div>
-              <div class="mega-pane" id="mp-studio">
-                <p>Bringing the story to life — video, social, education, infographics, and beyond.</p>
-                <div class="mega-sublinks"><a href="moa-moment.html">MOA Moment™</a><a href="science-carousel.html">Science Carousel™</a><a href="ad-to-education.html">Ad-to-Education Sequence™</a></div>
-                <a class="mega-explore" href="studio.html">Explore Science Studio™ →</a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </li>
-      <li><a href="work.html">Case Studies</a></li>
-      <li class="has-dropdown">
-        <a href="about.html">About</a>
-        <ul class="dropdown">
-          <li><a href="about.html#team">Our People</a></li>
-          <li><a href="initiatives.html">Initiatives</a></li>
-        <li><a href="careers.html">Careers</a></li>
-        </ul>
-      </li>
-      <li><a class="nav-cta" href="contact.html">Get Started</a></li>
-    </ul>
-  </div>
+<header class="nav" id="nav">
+  <a href="index.html"><img src="assets/logo-left.png" alt="Let There Be — Science Marketing"></a>
+  <button class="navt" id="navt" type="button" aria-label="Menu"></button>
+  <ul>
+    <li class="has-dd"><a href="engine.html">Science Marketing Engine</a>
+      <div class="dd dd-wide">
+        <div><a class="dd-h" href="science-intelligence.html">Science Intelligence&#8482;</a><a href="lit-review.html">Lit Review&#8482;</a><a href="claim-dev.html">Claim Dev&#8482;</a><a href="ai-index.html">AI Index&#8482;</a></div>
+        <div><a class="dd-h" href="science-story.html">Science Story&#8482;</a><a href="science-story-testing.html">Testing by Persuadable Research&#8482;</a></div>
+        <div><a class="dd-h" href="studio.html">Science Studio&#8482;</a><a href="moa-moment.html">MOA Moment&#8482;</a><a href="science-carousel.html">Science Carousel&#8482;</a><a href="ad-to-education.html">Ad-to-Education Sequence&#8482;</a></div>
+        <a class="dd-foot" href="regcheck.html"><b>RegCheck&#8482;</b><span>The compliance layer under every stage</span><i aria-hidden="true">&#8594;</i></a>
+      </div>
+    </li>
+    <li><a href="studio.html#videos">Videos</a></li>
+    <li><a href="work.html">Case Studies</a></li>
+    <li class="has-dd"><a href="about.html">About</a>
+      <div class="dd"><div><a href="about.html#team">Our People</a><a href="initiatives.html">Initiatives</a><a href="careers.html">Careers</a></div></div>
+    </li>
+    <li><a class="cta" href="contact.html">Get Started</a></li>
+  </ul>
 </header>
-
 <main id="main">
-
-<section class="page-hero">
-  <div class="blob-stage blob-hero" data-blob="ambient" data-palette="1"></div>
-  <div class="wrap">
-    <span class="kicker-page reveal">Science Intelligence</span>
-    <h1 class="wordmark-h1 reveal reveal-d1"><img class="hero-wordmark" src="assets/wordmarks/claim-dev.png" alt="Claim Dev™"></h1>
-    <hr class="divider reveal mt-2 mb-2">
-    <p class="hero-sub lead reveal reveal-d2">New things to say about your product, straight from the science.</p>
+<section class="ph grad intel">
+  <a class="ts-part rv" href="science-intelligence.html"><span>Part of</span><img src="assets/wordmarks/science-intelligence.png" alt="Science Intelligence&#8482;"></a>
+  <h1 class="wm-h1 rv"><img class="wm" src="assets/wordmarks/claim-dev.png" alt="Claim Dev&#8482;"></h1>
+  <p class="lede rv">New things your brand can say, from hero lines to comparative and positioning claims, built on your science and written to the rules of your category.</p>
+  <div class="hero-cta rv"><a class="btn solid" href="contact.html">Start Claim Dev&#8482; &#8594;</a><a class="btn ghost" href="work.html">See the work</a></div>
+</section>
+<section class="sec">
+  <div class="sec-head"><h2 class="rv">Every kind of claim your science can support.</h2><p class="rv">We use everything your science gives us to write the full set of things your brand can say.</p></div>
+  <div class="sc-grid five" data-stagger>
+    <div class="rv"><b>01</b><h3>Hero claims</h3><p>The main line for your pack, your product page and your ads.</p><blockquote>&#8220;Calm mind. Relaxed body. No morning fog.&#8221;*</blockquote></div>
+    <div class="rv"><b>02</b><h3>Positioning claims</h3><p>Short, provable facts that explain why your product matters.</p><blockquote>&#8220;Not all magnesium is absorbed the same.&#8221;</blockquote></div>
+    <div class="rv"><b>03</b><h3>Comparative claims</h3><p>How you stack up against other forms, formulas and competitors, written to hold up.</p><blockquote>&#8220;2.7&#215; better absorbed than magnesium oxide, at the same dose.&#8221;</blockquote></div>
+    <div class="rv"><b>04</b><h3>Ingredient claims</h3><p>What each active ingredient does, at the dose in your product.</p><blockquote>&#8220;L-theanine helps you relax without making you drowsy.&#8221;*</blockquote></div>
+    <div class="rv"><b>05</b><h3>Audience claims</h3><p>Versions for shoppers, doctors, pharmacists and retail buyers.</p><blockquote>&#8220;For new parents: wind down after bedtime, still ready for the 3&#8239;a.m. wake-up.&#8221;*</blockquote></div>
   </div>
 </section>
-<section>
-  <div class="wrap">
-    <span class="label reveal">What It Is</span>
-    <p class="lead reveal reveal-d1">Claims are what your brand gets to say. They&#8217;re on the front of the pack, in every ad and on every product page, and they decide how a shopper sees your product before they&#8217;ve tried it. Claim Dev&#8482; takes what your <a href="lit-review.html">Lit Review&#8482;</a> found and turns it into new claims: written in your brand&#8217;s voice, for the people you&#8217;re talking to, and inside the rules your category plays by.</p>
+<section class="sec dark">
+  <div class="sec-head"><h2 class="rv">One claim, written for everywhere it has to work.</h2><p class="rv">An example for a sleep supplement, built from what its Lit Review&#8482; found.</p></div>
+  <div class="cd-hero">
+    <span class="eyebrow rv">The hero claim</span><blockquote class="rv">Calm mind. Relaxed body. <b>No morning fog.</b>*</blockquote>
+  </div>
+  <div class="cd-ways" data-stagger>
+    <div class="rv"><span class="eyebrow">On the pack</span><p>Magnesium glycinate, 2.7&#215; better absorbed than oxide. L-theanine for calm without drowsiness.*</p></div>
+    <div class="rv"><span class="eyebrow">In your ads</span><p>Most sleep aids knock you out. Lullwell helps your body wind down.*</p></div>
+    <div class="rv"><span class="eyebrow">Against a competitor</span><p>Brand X uses magnesium oxide. At the same dose, the glycinate in Lullwell is absorbed 2.7&#215; better.</p></div>
+    <div class="rv"><span class="eyebrow">For pharmacists</span><p>For patients wary of sedating sleep aids: chelated magnesium glycinate with 100&#8239;mg L-theanine, a dose studied for relaxation without drowsiness.</p></div>
+  </div>
+  <p class="stats-note">Illustrative. Lullwell&#8482; Magnesium Night is a fictional product and the figures are invented. &#8220;Brand X&#8221; stands in for a named competitor. *Structure/function statement.</p>
+</section>
+<section class="sec">
+  <div class="sec-head"><h2 class="rv">Claims your review team can approve.</h2><p class="rv">Anyone can generate a claim. Writing the strongest one your science can actually back is the craft.</p></div>
+  <div class="why" data-stagger>
+    <div class="rv"><h3>Built on the evidence at large.</h3><p>Every claim is tied to the studies behind it, with how closely each one matches your product.</p></div>
+    <div class="rv"><h3>Written to your standard.</h3><p>What a supplement can say differs from a drug, a device or a cosmetic. Every line is written inside your rules.</p></div>
+    <div class="rv"><h3>Ready for review.</h3><p>Each claim comes with its sources and the reasoning behind the wording, so your medical, legal and regulatory teams can approve it faster.</p></div>
   </div>
 </section>
-<section><div class="wrap">
-  <hr class="divider mb-3">
-  <span class="label reveal">How We Write A Claim</span>
-  <h2 class="reveal reveal-d1 mb-1">From the science to what you say.</h2>
-  <p class="lead reveal mb-2">We take everything the research turned up and pull out what your product can actually use. Then we write it like marketing, because that&#8217;s what it is.</p>
-  <div class="cd-how">
-    <div class="reveal"><span class="cd-how-n">01</span><b>Find what&#8217;s ownable</b><p>What the science says about your product that nobody on the shelf is saying, and what your formula has that theirs doesn&#8217;t.</p></div>
-    <div class="reveal reveal-d1"><span class="cd-how-n">02</span><b>Change the positioning</b><p>Your efficacy language is often already set by your label or monograph. We bring new language from the science: a new angle, a new reason to choose you.</p></div>
-    <div class="reveal reveal-d2"><span class="cd-how-n">03</span><b>Write it for any audience</b><p>Shoppers, doctors, pharmacists, retail buyers. You choose who it&#8217;s for and we write for all of them, branded and in the voice your brand already uses.</p></div>
+<section class="sec tight">
+  <div class="sec-head"><h2 class="rv">Claims for any category.</h2><p class="rv">Each category has its own rules about what can be said. Here&#8217;s how a line might read in each.</p></div>
+  <div class="cd-regs" data-stagger>
+    <div class="rv"><span class="eyebrow">Dietary supplement</span><blockquote>&#8220;Magnesium your body actually absorbs, for a calmer wind-down.&#8221;*</blockquote></div>
+    <div class="rv"><span class="eyebrow">OTC medicine</span><blockquote>&#8220;Starts working in 20 minutes. Lasts all afternoon.&#8221;</blockquote></div>
+    <div class="rv"><span class="eyebrow">Medical device</span><blockquote>&#8220;Clinically shown to relieve dry eye in 7 days, without drops.&#8221;</blockquote></div>
+    <div class="rv"><span class="eyebrow">Food and beverage</span><blockquote>&#8220;An excellent source of magnesium, with zero added sugar.&#8221;</blockquote></div>
   </div>
-  <h3 class="cd-reg-h reveal">Written in the register your category needs.</h3>
-  <div class="cd-regs reveal"><div class="cd-reg"><span class="cd-reg-c">Dietary supplement</span><b>Structure/function</b><p class="cd-reg-l">“Supports a calm wind-down.”*</p><p class="cd-reg-n">How the body works, never what it treats. Carries the FDA disclaimer.</p></div><div class="cd-reg"><span class="cd-reg-c">OTC medicine</span><b>Monograph or approved label</b><p class="cd-reg-l">“Relief that lasts up to 12 hours.”</p><p class="cd-reg-n">Inside the indication on the label. Comparisons need a study behind them.</p></div><div class="cd-reg"><span class="cd-reg-c">Medical device</span><b>Cleared intended use</b><p class="cd-reg-l">“Shown to relieve dry eyes in 7 days.”</p><p class="cd-reg-n">Only what the device was cleared to do, with its own testing behind it.</p></div><div class="cd-reg"><span class="cd-reg-c">Food and beverage</span><b>Nutrient content and health claims</b><p class="cd-reg-l">“An excellent source of magnesium.”</p><p class="cd-reg-n">Set by how much is in a serving, and which health claims FDA allows.</p></div></div>
-  <p class="viz-note reveal mt-2">Illustrative lines</p>
-</div></section>
-<section><div class="wrap">
-  <hr class="divider mb-3">
-  <span class="label reveal">Anatomy Of A Claim</span>
-  <h2 class="reveal reveal-d1 mb-1">A hero claim, and every way to say it.</h2>
-  <p class="lead reveal mb-2">Claims arrive in directions. Each one has a hero line, other ways to say it, the evidence underneath, and the logic that keeps it standing in review.</p>
-
-  <div class="cx-hero reveal">
-    <div class="cx-hero-main">
-      <span class="cx-k">The hero claim</span>
-      <span class="cx-q" aria-hidden="true">&#8220;</span>
-      <p class="cx-hero-line">Most magnesium on the shelf is oxide. In studies, glycinate was absorbed <span class="grad-text">2.7&#215; better.</span> Lullwell is glycinate.</p>
-    </div>
-    <div class="cx-why"><span class="cx-k">Why it matters</span><p>Every bottle on the shelf leads with milligrams. The form decides how much of them you absorb, and nobody in the category says so.</p></div>
-  </div>
-
-  <div class="cx-alt reveal">
-    <span class="cx-k">Other ways to say it</span>
-    <div class="cx-alt-row"><span class="cx-tag">Number first</span><p class="cx-l1">2.7&#215; better absorbed than magnesium oxide, at the same dose.</p></div>
-    <div class="cx-alt-row"><span class="cx-tag">Brand voice</span><p class="cx-l2">Read the form, not just the milligrams.</p></div>
-    <div class="cx-alt-row"><span class="cx-tag">Names a competitor</span><p class="cx-l3">Brand X is magnesium oxide. Lullwell is glycinate.</p></div>
-    <div class="cx-alt-row"><span class="cx-tag">For pharmacists</span><p class="cx-l4">Glycinate, a chelated form, showed higher absorption than oxide at an equal elemental dose.</p></div>
-  </div>
-
-  <div class="cx-proof reveal">
-    <div class="cx-ev">
-      <span class="cx-k">The evidence</span>
-      <div class="cx-ev-chart viz-animate" role="img" aria-label="Glycinate absorbed 2.7 times more than oxide at the same dose">
-        <div class="cx-bar"><span>Oxide</span><i class="barfill" style="width:37%"></i><b>1&#215;</b></div>
-        <div class="cx-bar win"><span>Glycinate</span><i class="barfill stg" style="width:100%"></i><b>2.7&#215;</b></div>
-      </div>
-      <p class="cx-ev-note">A crossover trial at the product&#8217;s dose and form, backed by a review of 14 trials.</p>
-    </div>
-    <div class="cx-rules">
-      <span class="cx-k">What keeps it standing</span>
-      <ul>
-        <li class="ok">Say &#8220;in studies&#8221;</li>
-        <li class="no">Never &#8220;clinically proven&#8221;</li>
-        <li class="ok">Keep &#8220;at the same dose&#8221; attached</li>
-        <li class="no">No sleep outcomes, absorption only</li>
-        <li class="ok">Credit the form, not a test of this product</li>
-      </ul>
-    </div>
-  </div>
-  <p class="viz-note reveal mt-2">Illustrative &#183; Lullwell&#8482; is a fictional product; &#8220;Brand X&#8221; stands in for a named competitor</p>
-</div></section>
-<section><div class="wrap">
-  <hr class="divider mb-3">
-  <span class="label reveal">The Claim Ladder</span>
-  <h2 class="reveal reveal-d1 mb-1">You choose how far up the ladder you go.</h2>
-  <p class="lead reveal mb-2">Every idea can be said quietly or boldly. We write each step, from a plain fact about the category to a head-to-head line, and your team decides how far up to go.</p>
-  <div class="cd-ladder reveal"><div class="cd-step "><span class="cd-lv">Level 1</span><b>Educational</b><p>&#8220;Not all magnesium is absorbed the same way. Check the form on your label.&#8221;</p><span class="cd-sc-n">No product, no comparison.</span></div><div class="cd-step "><span class="cd-lv">Level 2</span><b>Category fact</b><p>&#8220;7 of 10 leading magnesium supplements use magnesium oxide.&#8221;</p><span class="cd-sc-n">A fact anyone can check on the shelf.</span></div><div class="cd-step "><span class="cd-lv">Level 3</span><b>Contrast</b><p>&#8220;Most magnesium on the shelf is oxide. Lullwell is glycinate, 2.7&#215; better absorbed.&#8221;</p><span class="cd-sc-n">The product enters, in its own sentence.</span></div><div class="cd-step "><span class="cd-lv">Level 4</span><b>Named contrast</b><p>&#8220;Brand X uses magnesium oxide. Lullwell uses glycinate.&#8221;</p><span class="cd-sc-n">Names a competitor. Legal&#8217;s call.</span></div><div class="cd-step"><span class="cd-lv">Level 5</span><b>Conclusion</b><p>&#8220;Lullwell works better than Brand X.&#8221;</p><span class="cd-sc-n">The product, put forward as the better choice.</span></div></div>
-  <p class="viz-note reveal mt-2">Illustrative &#183; Lullwell&#8482; is a fictional product; &#8220;Brand X&#8221; stands in for a named competitor</p>
-</div></section>
-<section>
-  <div class="wrap">
-    <span class="label reveal">Proof</span>
-    <h2 class="reveal reveal-d1 mb-2">Bausch + Lomb: <span class="grad-text">35 approved claims.</span></h2>
-    <div class="grid grid-3 mt-2">
-      <div class="stat reveal"><div class="stat-value"><span class="nm">35</span> claims</div><div class="stat-note">Compliant, evidence-graded, tied to source studies</div></div>
-      <div class="stat reveal reveal-d1"><div class="stat-value"><span class="nm">23</span> verified studies</div><div class="stat-note">Every claim re-checked against the published record</div></div>
-      <div class="stat reveal reveal-d2"><div class="stat-value">MLR approved</div><div class="stat-note">While the product was still in formulation</div></div>
-    </div>
-    <div class="btn-row mt-3 reveal"><a class="btn-ghost" href="case-bausch-lomb-claim-dev.html">Read the Full Case Study</a></div>
-  </div>
+  <p class="stats-note">Illustrative lines.</p>
 </section>
-<section>
-  <div class="wrap">
-    <span class="label reveal">What It Produces</span>
-    <p class="lead reveal mt-2">Claims you can put to work: hero claims and the lines around them, for shoppers and for healthcare professionals, each with the evidence behind it and the line it must not cross.</p>
-    <div class="btn-row mt-3 reveal"><a class="btn-ghost" href="science-story.html">Next: Science Story&#8482; &#8594;</a></div>
-  </div>
+<section class="sec">
+  <div class="sec-head"><h2 class="rv">It&#8217;s worked for Bausch + Lomb.</h2><a class="btn line rv" href="work.html">All case studies &#8594;</a></div>
+  <a class="xp rv" href="case-bausch-lomb-claim-dev.html">
+    <div class="xp-l"><img src="assets/clients/client-01.png" alt="Bausch + Lomb"><b>35 claims</b><p>Bausch + Lomb had a strong body of clinical literature for a new product and no claims written from it. We turned it into 35 claims, approved by their medical, legal and regulatory teams in three weeks.</p><span class="go">Read the case study <i>&#8594;</i></span></div>
+    <ul><li><strong>83 clinical studies</strong><span>Organized into a graded, searchable claims library</span></li><li><strong>35 new compliant claims</strong><span>Structure-function, each tied to its source studies</span></li><li><strong>MLR approved</strong><span>While the product was still being formulated</span></li></ul>
+  </a>
 </section>
-<section class="faq-sec">
-  <div class="wrap">
-    <hr class="divider mb-3 reveal">
-    <span class="label reveal">FAQ</span>
-    <h2 class="reveal mb-2">Common questions</h2>
-    <div class="faq reveal reveal-d1">
-      <details>
-        <summary>What is Claim Dev™?</summary>
-        <p>Claim Dev™ turns your science into new things your brand can say: hero claims and supporting lines, written for your audience and your category, each tied to the studies behind it.</p>
-      </details>
-      <details>
-        <summary>What does Claim Dev™ deliver?</summary>
-        <p>A graded, searchable claims library: structure-function claims mapped to evidence, source-log verification, and language built to survive medical, legal, and regulatory (MLR) review.</p>
-      </details>
-      <details>
-        <summary>Will the claims survive MLR?</summary>
-        <p>That's the point. Every claim is evidence-graded and traceable to the published record, so your legal and regulatory teams can verify it quickly and approve with confidence.</p>
-      </details>
-      <details>
-        <summary>How long does Claim Dev™ take?</summary>
-        <p>Typically a matter of months. In one engagement, a 35-claim, MLR-approved roadmap was delivered in three weeks — while the product was still being formulated.</p>
-      </details>
-      <details>
-        <summary>Do I need a Lit Review™ first?</summary>
-        <p>Often, yes. Lit Review™ surfaces the evidence; Claim Dev™ organizes it into approvable claims. Together they form the foundation of your Science Story™.</p>
-      </details>
-      <details>
-        <summary>How is this different from claims software?</summary>
-        <p>Software suggests claim language and scores its risk automatically; your team still validates it and carries it through review. We deliver finished claim development: graded, tied to verified sources, scoped to your regulatory class, and supported through MLR. We wrote a fuller comparison here: <a href="ingredientai-vs-lettherebe.html">IngredientAI vs. Let There Be</a>.</p>
-      </details>
-    </div>
-  </div>
+<section class="sec">
+  <div class="sec-head"><h2 class="rv">Common questions</h2></div>
+  <div class="faq rv"><details><summary>What is Claim Dev™?</summary><p>Claim Dev™ turns your science into new things your brand can say: hero claims and supporting lines, written for your audience and your category, each tied to the studies behind it.</p></details><details><summary>What does Claim Dev™ deliver?</summary><p>A graded, searchable claims library: structure-function claims mapped to evidence, source-log verification, and language built to survive medical, legal, and regulatory (MLR) review.</p></details><details><summary>Will the claims survive MLR?</summary><p>That's the point. Every claim is evidence-graded and traceable to the published record, so your legal and regulatory teams can verify it quickly and approve with confidence.</p></details><details><summary>How long does Claim Dev™ take?</summary><p>Typically a matter of months. In one engagement, a 35-claim, MLR-approved roadmap was delivered in three weeks — while the product was still being formulated.</p></details><details><summary>Do I need a Lit Review™ first?</summary><p>Often, yes. Lit Review™ surfaces the evidence; Claim Dev™ organizes it into approvable claims. Together they form the foundation of your Science Story™.</p></details><details><summary>How is this different from claims software?</summary><p>Software suggests claim language and scores its risk automatically; your team still validates it and carries it through review. We deliver finished claim development: graded, tied to verified sources, scoped to your regulatory class, and supported through MLR. We wrote a fuller comparison here: <a href="ingredientai-vs-lettherebe.html">IngredientAI vs. Let There Be</a>.</p></details></div>
 </section>
-<section class="cta-band">
-  <div class="wrap">
-    <hr class="divider center mb-2">
-    <h2 class="reveal">Have science but no claims?</h2>
-    <p class="reveal reveal-d1">Claim Dev™ turns your existing studies into marketing language that survives scrutiny.</p>
-    <a class="btn reveal reveal-d2" href="contact.html">Organize My Claims</a>
-  </div>
+<section class="end solo dark">
+  <h2 class="rv">Turn your science into claims.</h2>
+  <div class="end-row"><p class="rv">Send us your studies. We&#8217;ll tell you what claims they can support.</p><div class="hero-cta rv"><a class="btn solid" href="contact.html">Start Claim Dev&#8482; &#8594;</a></div></div>
 </section>
-
 </main>
-
 <footer>
-  <div class="wrap">
-    <div class="footer-grid">
-      <div class="footer-logo">
-        <img src="assets/logo-left.png" alt="Let There Be — Science Marketing">
-        <p class="footer-tag">Science leads, creativity amplifies.</p>
-        <a class="footer-social" href="https://www.linkedin.com/company/let-there-be/" target="_blank" rel="noopener">LinkedIn ↗</a>
-      </div>
-      <div>
-        <h4>The Engine</h4>
-        <ul>
-          <li><a href="engine.html">Overview — The Model</a></li>
-          <li><a href="science-intelligence.html">Science Intelligence™</a></li>
-          <li><a href="science-story.html">Science Story™</a></li>
-          <li><a href="studio.html">Science Studio™</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Capabilities</h4>
-        <ul>
-          <li><a href="lit-review.html">Lit Review™</a></li>
-          <li><a href="claim-dev.html">Claim Dev™</a></li>
-          <li><a href="ai-index.html">AI Index™</a></li>
-          <li><a href="moa-moment.html">MOA Moment™</a></li>
-          <li><a href="science-carousel.html">Science Carousel™</a></li>
-          <li></li>
-          <li><a href="ad-to-education.html">Ad-to-Education Sequence™</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Company</h4>
-        <ul>
-          <li><a href="work.html">Case Studies</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="initiatives.html">Initiatives</a></li>
-          <li><a href="careers.html">Careers</a></li>
-          <li><a href="contact.html">Get Started</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="footer-legal">
-      <p>Science Story™, What's Your Science Story?™, Science Intelligence™, Science Studio™, MOA Moment™, Ad-to-Education Sequence™, Lit Review™, Claim Dev™, Science Carousel™, and AI Index™ are trademarks of Let There Be.</p>
-      <p>© <span data-year>2026</span> Let There Be. All Rights Reserved. — lettherebe.com</p>
-    </div>
+  <div class="f-grid">
+    <div><img src="assets/logo-left.png" alt="Let There Be — Science Marketing"><p>Science leads, creativity amplifies.</p><a href="https://www.linkedin.com/company/let-there-be/" target="_blank" rel="noopener">LinkedIn &#8599;</a></div>
+    <div><h4>The Engine</h4><a href="engine.html">Overview</a><a href="science-intelligence.html">Science Intelligence&#8482;</a><a href="science-story.html">Science Story&#8482;</a><a href="studio.html">Science Studio&#8482;</a><a href="regcheck.html">RegCheck&#8482;</a></div>
+    <div><h4>Capabilities</h4><a href="lit-review.html">Lit Review&#8482;</a><a href="claim-dev.html">Claim Dev&#8482;</a><a href="ai-index.html">AI Index&#8482;</a><a href="moa-moment.html">MOA Moment&#8482;</a><a href="science-carousel.html">Science Carousel&#8482;</a><a href="ad-to-education.html">Ad-to-Education Sequence&#8482;</a></div>
+    <div><h4>Company</h4><a href="studio.html#videos">Videos</a><a href="work.html">Case Studies</a><a href="about.html">About</a><a href="initiatives.html">Initiatives</a><a href="careers.html">Careers</a><a href="contact.html">Get Started</a></div>
   </div>
+  <div class="f-legal"><p>Science Story&#8482;, What&#8217;s Your Science Story?&#8482;, Science Intelligence&#8482;, Science Studio&#8482;, MOA Moment&#8482;, Ad-to-Education Sequence&#8482;, Lit Review&#8482;, Claim Dev&#8482;, Science Carousel&#8482;, AI Index&#8482; and RegCheck&#8482; are trademarks of Let There Be.</p><p>&#169; 2026 Let There Be. All Rights Reserved.</p></div>
 </footer>
-
-<script src="js/main.js"></script>
+<script src="js/v3.js"></script>
 </body>
 </html>

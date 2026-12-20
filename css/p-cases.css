@@ -1,0 +1,227 @@
+/* CASE STUDIES — case pages (.cs-*) and the index (.wx-*). Loaded after v3.css. */
+
+/* client logos: each file is cropped to its artwork and sized so they look the same weight */
+.clogo{--lh:clamp(26px,2.5vw,48px);position:relative;display:block;overflow:hidden;height:calc(var(--lh)*var(--k));width:calc(var(--lh)*var(--k)*var(--ar));max-width:100%;flex:0 0 auto;align-self:flex-start}
+.clogo img{position:absolute;max-width:none;height:auto;filter:brightness(0)}
+.dark .clogo img,.on-ink .clogo img{filter:brightness(0) invert(1)}
+
+/* ---------- HERO: the headline spans the page on one line ---------- */
+.cs-hero{padding:clamp(110px,9.5vw,170px) var(--pad) clamp(40px,4vw,72px)}
+.cs-hero .eyebrow{display:block}
+.cs-hero .eyebrow a{border-bottom:1.5px solid currentColor}
+.cs-hero .eyebrow i{font-style:normal;opacity:.4;margin:0 .8em}
+.cs-hero>.clogo{--lh:clamp(34px,3.6vw,70px);margin-top:clamp(28px,3.4vw,64px)}
+.cs-bot{display:flex;justify-content:space-between;align-items:flex-end;gap:24px 40px;margin-top:clamp(20px,2.2vw,40px)}
+.cs-stages{display:flex;gap:8px;flex:0 0 auto}
+.cs-stages a{color:#fff;font-size:clamp(.74rem,.86vw,.98rem);font-weight:600;letter-spacing:.04em;padding:.7em 1.25em;border-radius:999px;white-space:nowrap;transition:transform var(--t-fast) var(--ease)}
+.cs-stages a:hover{transform:translateY(-2px)}
+.cs-stages .intel{background-image:var(--g-intel)}.cs-stages .story{background-image:var(--g-story)}.cs-stages .studio{background-image:var(--g-studio)}
+.cs-hero h1{font-size:min(10.4vw,calc((100vw - 2*var(--pad))/var(--w)*.975));white-space:nowrap;line-height:1;margin:clamp(18px,2vw,38px) 0 0 -.035em;padding-bottom:.06em}
+.cs-hero .lede{font-size:clamp(1.15rem,1.75vw,2.1rem);font-weight:400;letter-spacing:-.012em;line-height:1.32;max-width:50ch;text-wrap:balance}
+
+/* ---------- THE WORK (dark) ---------- */
+.cs-work h2{font-size:clamp(2.1rem,4.1vw,5.4rem)}
+.cs-vid{margin:0;min-width:0}
+.cs-vid .frame{position:relative;aspect-ratio:16/9;border-radius:clamp(14px,1.6vw,26px);overflow:hidden;background:#16171c}
+.cs-vid.vert .frame{aspect-ratio:9/16}
+.cs-vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.cs-vid figcaption{display:flex;align-items:center;gap:.7em;padding:clamp(12px,1.2vw,20px) 4px 0;font-size:clamp(1rem,1.25vw,1.45rem);font-weight:600;letter-spacing:-.015em}
+.cs-vid figcaption b{display:grid;place-items:center;width:1.7em;height:1.7em;border-radius:50%;background-image:var(--grad);color:var(--ink);font-size:.78em;font-weight:700;letter-spacing:0}
+.cs-made .eyebrow{display:block;opacity:.6;margin-bottom:clamp(10px,1vw,16px)}
+.cs-made ul{list-style:none;border-top:1px solid rgba(128,128,128,.5)}
+.cs-made li{padding:clamp(10px,.95vw,16px) 0;border-bottom:1px solid rgba(128,128,128,.5);font-size:clamp(1rem,1.25vw,1.45rem);font-weight:500;letter-spacing:-.012em}
+/* one 16:9 video: what we made beside it */
+.cs-work.v1{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.25fr);gap:clamp(24px,4vw,80px);align-items:stretch}
+.cs-work.v1 .cs-aside{display:flex;flex-direction:column;justify-content:space-between;gap:40px;padding-bottom:calc(clamp(12px,1.2vw,20px) + clamp(1rem,1.25vw,1.45rem)*1.5)}
+/* two 16:9 videos, in order */
+.cs-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(12px,1.4vw,24px);align-items:end;margin-bottom:clamp(30px,3.6vw,60px)}
+.cs-head .cs-made .eyebrow{margin-bottom:12px}
+.cs-head .cs-made ul{border:0;display:flex;flex-wrap:wrap;gap:8px}
+.cs-head .cs-made li{border:1.5px solid rgba(255,255,255,.4);border-radius:999px;padding:.55em 1.1em;font-size:clamp(.86rem,.98vw,1.1rem);white-space:nowrap}
+.cs-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,1.4vw,24px);align-items:start}
+/* two vertical videos: story on the left, the two 9:16 frames on the right */
+.cs-work.vv{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(30px,5vw,100px);align-items:stretch}
+.cs-work.vv .cs-pair{grid-template-columns:repeat(2,clamp(220px,20.5vw,400px))}
+.cs-work.vv .cs-aside{display:flex;flex-direction:column;gap:clamp(22px,2.4vw,44px);padding-bottom:calc(clamp(12px,1.2vw,20px) + clamp(1rem,1.25vw,1.45rem)*1.5)}
+.cs-work.vv .cs-made{margin-top:auto}
+.cs-text p{font-size:clamp(1.02rem,1.22vw,1.42rem);font-weight:400;line-height:1.5;text-wrap:pretty;max-width:62ch}
+.cs-text p+p{margin-top:1em}
+.cs-work.vv .cs-made ul{border:0;display:flex;flex-wrap:wrap;gap:8px}
+.cs-work.vv .cs-made li{border:1.5px solid rgba(255,255,255,.4);border-radius:999px;padding:.55em 1.1em;font-size:clamp(.86rem,.98vw,1.1rem);white-space:nowrap}
+
+/* ---------- RESULTS ---------- */
+.p-case h2.eyebrow{font-size:.78rem;font-weight:600;letter-spacing:.2em;line-height:1.5;opacity:.6;margin-bottom:clamp(14px,1.4vw,22px)}
+.p-case h2.eyebrow+*{border-top:2px solid currentColor;padding-top:clamp(26px,3vw,52px)}
+.cs-stats{display:grid;gap:clamp(22px,3vw,60px)}
+.cs-stats.n1{grid-template-columns:1fr}
+.cs-stats.n2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.cs-stats.n3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.cs-stats.n5{grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(18px,2.2vw,44px)}
+.cs-stats b{display:block;width:fit-content;font-size:clamp(3.6rem,8vw,11rem);font-weight:700;letter-spacing:-.045em;line-height:.92;background-image:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;padding:0 .06em .08em 0;margin-left:-.03em;white-space:nowrap}
+.cs-stats.n2 b{font-size:clamp(4rem,11vw,15rem)}
+.cs-stats strong{display:block;font-size:clamp(1.2rem,1.9vw,2.3rem);font-weight:700;letter-spacing:-.022em;line-height:1.1;margin-top:clamp(8px,.9vw,16px)}
+.cs-stats span{display:block;font-size:clamp(1rem,1.15vw,1.32rem);font-weight:400;line-height:1.42;opacity:.8;margin-top:clamp(8px,.8vw,14px);max-width:34ch;text-wrap:pretty}
+.cs-stats.n3.short b{font-size:clamp(4rem,11vw,15rem)}
+.cs-stats.n5 b{font-size:clamp(3.6rem,9.4vw,13rem)}
+/* a single result reads as one line */
+.cs-stats.n1>div{display:flex;align-items:flex-end;gap:clamp(16px,2.4vw,48px);flex-wrap:wrap}
+.cs-stats.n1 b{font-size:clamp(6rem,17vw,24rem);line-height:.8;padding-bottom:.02em}
+.cs-stats.n1 strong{font-size:clamp(2rem,5.6vw,7.6rem);letter-spacing:-.03em;line-height:1;margin:0}
+.cs-stats.n1 span{flex-basis:100%;font-size:clamp(1.1rem,1.5vw,1.8rem);margin-top:clamp(8px,1vw,18px)}
+.cs-stats.n5 strong{font-size:clamp(1.1rem,1.5vw,1.8rem)}
+.cs-stats.n5 span{font-size:clamp(.95rem,1.02vw,1.18rem)}
+
+/* ---------- THE STORY ---------- */
+.cs-cols{display:grid;gap:clamp(24px,4vw,80px)}
+.cs-cols.n2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.cs-cols.n3{grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,3vw,60px)}
+.cs-cols p{font-size:clamp(1.05rem,1.36vw,1.62rem);font-weight:400;line-height:1.5;text-wrap:pretty}
+.cs-cols.n3 p{font-size:clamp(1.02rem,1.2vw,1.42rem)}
+.cs-story .cs-made{margin-top:clamp(30px,3.4vw,60px)}
+.cs-story .cs-made ul{border:0;display:flex;flex-wrap:wrap;gap:8px}
+.cs-story .cs-made li{border:1.5px solid rgba(12,13,16,.5);border-radius:999px;padding:.55em 1.1em;font-size:clamp(.86rem,.98vw,1.1rem);white-space:nowrap}
+
+/* ---------- QUOTE ---------- */
+.cs-quote blockquote{font-size:clamp(1.5rem,3.1vw,4rem);max-width:36ch;text-wrap:balance}
+.cs-quote.long blockquote{font-size:clamp(1.35rem,2.45vw,3.1rem);max-width:50ch}
+
+/* ---------- MORE CASE STUDIES ---------- */
+.cs-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,1.4vw,24px)}
+.cs-card{background:#fff;border-radius:clamp(18px,2vw,34px);padding:clamp(24px,2.6vw,48px);display:flex;flex-direction:column;box-shadow:0 10px 30px rgba(12,13,16,.06);transition:transform var(--t-fast) var(--ease),box-shadow var(--t-fast) var(--ease)}
+.cs-card:hover{transform:translateY(-4px);box-shadow:0 22px 50px rgba(12,13,16,.12)}
+.cs-card .clogo{--lh:clamp(24px,2.1vw,40px)}
+.cs-card .res{margin-top:clamp(26px,3vw,56px)}
+.cs-card .res b{font-size:clamp(3rem,5.4vw,7.4rem);font-weight:700;letter-spacing:-.045em;line-height:.92;background-image:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;padding:0 .06em .06em 0;white-space:nowrap}
+.cs-card .res b{display:block;width:fit-content}
+.cs-card .res em{display:block;font-style:normal;margin-top:.35em;font-size:clamp(1rem,1.25vw,1.45rem);font-weight:600;letter-spacing:-.012em}
+.cs-card h3{font-size:clamp(1.3rem,1.9vw,2.3rem);font-weight:700;letter-spacing:-.025em;line-height:1.1;margin-top:clamp(14px,1.4vw,24px)}
+.cs-card.nores h3{font-size:clamp(1.9rem,3.2vw,4.2rem);line-height:1;margin-top:clamp(26px,3vw,56px)}
+.cs-card .go{margin-top:auto;padding-top:clamp(24px,2.6vw,46px);font-size:.8rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;display:inline-flex;gap:10px}
+.cs-card .go i{font-style:normal;transition:transform var(--t-fast) var(--ease)}
+.cs-card:hover .go i{transform:translateX(8px)}
+
+@media(max-width:900px){
+  .cs-bot{flex-direction:column;align-items:flex-start}.cs-stages{flex-wrap:wrap}
+  .cs-hero h1{white-space:normal;font-size:clamp(2.7rem,12.5vw,5rem);text-wrap:balance}
+  .cs-work.v1,.cs-work.vv,.cs-head,.cs-cols.n2,.cs-cols.n3,.cs-cards{grid-template-columns:1fr}
+  .cs-work.v1 .cs-aside,.cs-work.vv .cs-aside{padding-bottom:0}
+  .cs-work.v1 .cs-vid{order:-1}
+  .cs-work.vv .cs-pair{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cs-work.v2 .cs-pair{grid-template-columns:1fr;gap:26px}
+  .cs-stats.n2,.cs-stats.n3{grid-template-columns:1fr}
+  .cs-stats.n5{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cs-stats.n2 b,.cs-stats b,.cs-stats.n3.short b{font-size:clamp(4rem,19vw,7rem)}
+  .cs-stats.n5 b{font-size:clamp(3.4rem,15vw,6rem)}
+  .cs-stats.n1 b{font-size:clamp(7rem,40vw,12rem)}
+}
+
+/* ============================================================
+   INDEX (work.html)
+   ============================================================ */
+.wx-hero{padding-bottom:clamp(40px,4vw,72px)}
+.wx-hero h1{font-size:clamp(3rem,8.4vw,12rem);margin-left:-.04em}
+.wx-feat .frame{position:relative;aspect-ratio:16/9;border-radius:clamp(16px,1.8vw,30px);overflow:hidden;background:#16171c}
+.wx-feat video,.wx-feat .hd{position:absolute;inset:0;width:100%;height:100%;border:0}
+.wx-feat video{object-fit:contain}
+.wx-feat .hd{opacity:0;pointer-events:none;transition:opacity var(--t) var(--ease)}
+.wx-feat .hd.on{opacity:1}
+.wx-feat .res b{display:block;width:fit-content;font-weight:700;letter-spacing:-.045em;line-height:.92;background-image:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;padding:0 .06em .06em 0;white-space:nowrap}
+.wx-feat .res em{display:block;font-style:normal;font-weight:600;letter-spacing:-.015em}
+.wx-feat .go,.wx-row .arr{font-style:normal}
+.wx-feat .go{font-size:.8rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;display:inline-flex;gap:10px}
+.wx-feat .go i{font-style:normal;transition:transform var(--t-fast) var(--ease)}
+.wx-feat a:hover .go i{transform:translateX(8px)}
+.wx-feat .frame{transition:transform var(--t-fast) var(--ease)}
+.wx-feat a:hover .frame{transform:translateY(-4px)}
+/* the lead case: clip beside its headline and result */
+.wx-lead{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(24px,4vw,80px);align-items:center}
+.wx-txt{display:flex;flex-direction:column;align-items:flex-start}
+.wx-txt .clogo{--lh:clamp(30px,2.9vw,56px)}
+.wx-txt h2{font-size:clamp(1.5rem,2.3vw,2.9rem);margin-top:clamp(16px,1.8vw,32px);white-space:nowrap}
+.wx-txt .res{margin-top:clamp(10px,1.2vw,22px)}
+.wx-txt .res b{font-size:clamp(4.4rem,10.4vw,14.6rem)}
+.wx-txt .res em{font-size:clamp(1.3rem,2.3vw,2.9rem)}
+.wx-txt p{font-size:clamp(1rem,1.22vw,1.42rem);font-weight:400;line-height:1.45;margin-top:clamp(16px,1.8vw,32px);max-width:36ch;text-wrap:pretty;opacity:.86}
+.wx-txt .go{margin-top:clamp(20px,2.2vw,40px)}
+/* the other two, side by side */
+.wx-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,1.4vw,24px);margin-top:clamp(40px,4.6vw,84px)}
+.wx-half{display:block}
+.wx-cap{display:flex;justify-content:space-between;align-items:flex-start;gap:24px;padding:clamp(18px,1.8vw,32px) 4px 0}
+.wx-cap .clogo{--lh:clamp(22px,2vw,38px)}
+.wx-cap h2{font-size:clamp(1.3rem,1.9vw,2.3rem);margin-top:clamp(12px,1.2vw,22px);white-space:nowrap}
+.wx-cap .go{margin-top:clamp(16px,1.6vw,28px)}
+.wx-cap .res{text-align:right}
+.wx-cap .res b{font-size:clamp(3rem,5.6vw,7.8rem);margin-left:auto;padding-right:.02em}
+.wx-cap .res em{font-size:clamp(1rem,1.3vw,1.6rem);margin-top:.3em}
+
+/* the rest: large rows to scan across */
+.wx-rows{border-top:2px solid var(--ink)}
+.wx-row{display:grid;grid-template-columns:minmax(0,.62fr) minmax(0,1.5fr) minmax(0,1fr) auto;gap:clamp(18px,3vw,60px);align-items:center;padding:clamp(22px,2.3vw,42px) 0;border-bottom:1px solid rgba(12,13,16,.2);position:relative}
+.wx-row::before{content:"";position:absolute;inset:0 calc(var(--pad)*-.45);background:#fff;border-radius:clamp(14px,1.6vw,26px);opacity:0;z-index:-1;transition:opacity var(--t-fast) var(--ease)}
+.wx-all{position:relative;isolation:isolate}
+.wx-row:hover::before{opacity:1}
+.wx-row .clogo{--lh:clamp(22px,2vw,38px);align-self:center}
+.wx-row h3{font-size:clamp(1.5rem,2.5vw,3.2rem);font-weight:700;letter-spacing:-.03em;line-height:1.04;text-wrap:balance}
+.wx-row p{font-size:clamp(.98rem,1.1vw,1.28rem);font-weight:400;line-height:1.42;margin-top:clamp(8px,.8vw,14px);max-width:60ch;text-wrap:pretty;opacity:.82}
+.wx-row .tags{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:clamp(10px,1vw,18px)}
+.wx-row .tags i{font-style:normal;font-size:clamp(.74rem,.8vw,.9rem);font-weight:600;letter-spacing:.02em;display:inline-flex;align-items:center;gap:.5em;white-space:nowrap}
+.wx-row .tags i::before{content:"";width:.72em;height:.72em;border-radius:50%}
+.wx-row .tags .intel::before{background-image:var(--g-intel)}.wx-row .tags .story::before{background-image:var(--g-story)}.wx-row .tags .studio::before{background-image:var(--g-studio)}
+.wx-row .res b{display:block;width:fit-content;font-size:clamp(2.8rem,5.2vw,7.2rem);font-weight:700;letter-spacing:-.045em;line-height:.92;background-image:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;padding:0 .06em .06em 0;white-space:nowrap}
+.wx-row .res em{display:block;font-style:normal;font-size:clamp(1rem,1.25vw,1.5rem);font-weight:600;letter-spacing:-.015em;margin-top:.25em}
+.wx-row .arr{font-size:clamp(1.4rem,2vw,2.4rem);transition:transform var(--t-fast) var(--ease)}
+.wx-row:hover .arr{transform:translateX(8px)}
+.p-work .quote .q blockquote{max-width:40ch;font-size:clamp(1.5rem,3vw,3.8rem)}
+
+@media(max-width:900px){
+  .wx-lead,.wx-two{grid-template-columns:1fr}
+  .wx-two{gap:44px}
+  .wx-txt h2,.wx-cap h2{white-space:normal}
+  .wx-cap{flex-direction:column;gap:14px}
+  .wx-cap .res{text-align:left;order:-1}.wx-cap .res b{margin-left:0}
+  .wx-row{grid-template-columns:1fr auto;gap:14px 16px;align-items:end}
+  .wx-row .clogo{grid-column:1/-1}
+  .wx-row .what{grid-column:1/-1}
+  .wx-row .res:empty{display:none}
+}
+.wx-hero{display:flex;justify-content:space-between;align-items:flex-end;gap:20px 60px;flex-wrap:wrap}
+.wx-hero .lede{margin:0 0 .5em;max-width:30ch}
+.p-work .end h2{font-size:clamp(2.1rem,4.9vw,7.6rem)}
+.p-work .quote .q blockquote{max-width:46ch;font-size:clamp(1.45rem,2.7vw,3.5rem)}
+@media(max-width:900px){.wx-row .res:empty+.arr{display:none}.wx-hero .lede{max-width:none}}
+.wx-txt h2{white-space:normal!important;text-wrap:balance;font-size:clamp(1.4rem,2.2vw,2.8rem)!important;line-height:1.1}
+/* review: videos sit on light, more room at the top */
+.cs-work:not(.dark) .cs-made li{border-color:rgba(12,13,16,.25)}
+.cs-work:not(.dark){background:#fff}
+.cs-hero{padding:clamp(150px,13vw,240px) var(--pad) clamp(64px,6vw,120px)}
+.cs-hero>.clogo{margin-top:clamp(40px,4.4vw,84px)}
+.cs-hero h1{margin-top:clamp(30px,3.2vw,60px)}
+.cs-bot{margin-top:clamp(30px,3.2vw,60px)}
+.wx-feat:not(.dark){background:#fff}
+/* Case study list: each row is its own rounded card (no hard rules), lifting on hover like the other cards */
+.wx-rows{border-top:0!important;display:flex;flex-direction:column;gap:clamp(12px,1.4vw,24px)}
+.wx-row{background:#fff;border-bottom:0!important;border-radius:clamp(18px,2vw,34px);padding:clamp(24px,2.4vw,44px) clamp(26px,3vw,56px);transition:transform var(--t-fast) var(--ease),box-shadow var(--t-fast) var(--ease)}
+.wx-row::before{display:none!important}
+.wx-row:hover{transform:translateY(-4px);box-shadow:0 22px 50px rgba(12,13,16,.08)}
+.dark .wx-row{background:rgba(255,255,255,.06)}
+@media(max-width:900px){.cs-hero h1{font-size:clamp(2rem,9.6vw,3.4rem)!important;white-space:normal!important}}
+/* Case study videos: the phone-mockup videos are made on grey, so the work section is grey to match
+   and the video backgrounds disappear into the page. */
+.cs-work:not(.dark){background:#f0f0f0!important}
+.cs-work:not(.dark) .cs-vid .frame{background:#f0f0f0}
+.cs-work h2::before{content:"";display:block;width:clamp(40px,3.4vw,64px);height:4px;border-radius:2px;background-image:var(--grad);margin-bottom:clamp(18px,1.8vw,30px)}
+/* Case study results: plain numbers (black on grey, white on dark). Gradient stays on the case cards. */
+.cs-stats b{background:none!important;-webkit-background-clip:border-box!important;background-clip:border-box!important;color:inherit!important;-webkit-text-fill-color:currentColor!important}
+/* More case studies: one continuous row of every other case, scrolling on its own (pauses on hover) */
+.cs-rail{overflow:hidden;margin:0 calc(var(--pad)*-1);padding:6px 0 18px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent);mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent)}
+.cs-track{display:flex;gap:clamp(12px,1.4vw,24px);width:max-content;animation:csrail 90s linear infinite;padding-left:var(--pad)}
+.cs-track>.cs-dup{display:contents}
+.cs-rail:hover .cs-track{animation-play-state:paused}
+.cs-track .cs-card{flex:0 0 clamp(290px,24vw,420px)}
+@keyframes csrail{to{transform:translateX(-50%)}}
+@media(max-width:900px){
+  .cs-rail{overflow-x:auto;-webkit-mask-image:none;mask-image:none;scroll-snap-type:x mandatory}
+  .cs-track{animation:none}.cs-track>.cs-dup{display:none}
+  .cs-track .cs-card{flex:0 0 80vw;scroll-snap-align:start}
+}
+@media(prefers-reduced-motion:reduce){.cs-rail{overflow-x:auto}.cs-track{animation:none}.cs-track>.cs-dup{display:none}}
