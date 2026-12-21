@@ -280,3 +280,12 @@ a.case:hover .frame{transform:translateY(-4px)}
 .st-ways2 p{font-size:clamp(1rem,1.2vw,1.4rem);line-height:1.5;opacity:.92}
 @media(max-width:900px){.st-ways2{grid-template-columns:1fr}}
 .st-makes h3{font-size:clamp(1.3rem,2.1vw,2.7rem)!important}
+/* Phones: compact player controls; title and sound toggle on one line, small video chips */
+@media(max-width:900px){
+  .st-bar{flex-direction:row!important;align-items:center!important;justify-content:space-between;gap:12px;padding-top:12px}
+  .st-bar b{font-size:1.05rem!important}
+  .st-snd{padding:8px 14px!important;font-size:.72rem!important;flex:0 0 auto}
+  .st-list{gap:6px!important;margin-top:14px}
+  .st-list button{font-size:.82rem!important;padding:7px 12px!important;line-height:1.2}
+  .st-list button.on{padding-left:12px!important}
+}

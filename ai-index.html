@@ -119,22 +119,69 @@
 </script>
 </section>
 <section class="sec dark">
-  <div class="sec-head stack"><h2 class="rv">The same question, before and after.</h2><p class="rv">What an assistant says about a sleep supplement today, and what it says once the science is on the product page.</p></div>
-  <div class="ax-q rv"><span class="eyebrow">A shopper asks</span><p class="bub">Does Lullwell Magnesium Night actually work?</p></div>
-  <div class="ax-two" data-stagger>
-    <div class="ax-a before rv">
-      <span class="eyebrow">Today</span>
-      <p class="ans">Lullwell Magnesium Night contains magnesium, which some people take for sleep. Research on magnesium and sleep is mixed, and the brand doesn&#8217;t share much detail about the studies behind its product. Reviews are generally positive. Talk to your doctor before starting a supplement.</p>
-      <div class="src"><small>What it drew on</small><ul><li>Lullwell&#8217;s product page, with no studies on it</li><li>A supplement review blog</li><li>A forum thread</li></ul></div>
+  <div class="sec-head stack"><h2 class="rv">The same question, before and after.</h2><p class="rv">What an assistant says about a sleep supplement today, and what it says once the science is on the brand&#8217;s own site.</p></div>
+  <div class="ai-pair rv" id="aiPair">
+    <div class="ai-win ba">
+      <div class="ai-bar"><i></i><i></i><i></i><span>Today</span></div>
+      <div class="ai-body">
+        <p class="ai-q">Does Lullwell Magnesium Night actually work?</p>
+        <div class="ai-a">
+          <span class="ai-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          <p class="ai-text" data-full="Lullwell Magnesium Night contains magnesium, which some people take for sleep. Research on magnesium and sleep is mixed, and the brand doesn&#8217;t share much detail about the studies behind its product. Reviews are generally positive. Talk to your doctor before starting a supplement."></p>
+          <ul class="ai-src weak">
+            <li><b>1</b><span>lullwell.com</span>Product page, with no studies on it</li>
+            <li><b>2</b><span>Blog</span>A supplement review roundup</li>
+            <li><b>3</b><span>Forum</span>&#8220;Does magnesium even work for sleep?&#8221;</li>
+          </ul>
+        </div>
+      </div>
     </div>
-    <div class="ax-a after rv">
-      <span class="eyebrow">With an AI Index&#8482;</span>
-      <p class="ans">Yes, for many people. Lullwell Magnesium Night contains 200&#8202;mg of magnesium glycinate, and in <b>two clinical studies, adults taking magnesium fell asleep faster</b> than those taking a placebo.<sup>1,2</sup> Lullwell recommends two capsules about 30 minutes before bed.<sup>3</sup></p>
-      <div class="chg"><small>What changed</small><p>The page. The product is the same. The assistant found a plain answer, the study behind it and a link it could check.</p></div>
-      <div class="src"><small>What it drew on</small><ul><li>Lullwell&#8217;s FAQ: &#8220;Does Magnesium Night work?&#8221;</li><li>The two studies it links, on PubMed</li><li>Lullwell&#8217;s article on how to take it</li></ul></div>
+    <div class="ai-win ba after">
+      <div class="ai-bar"><i></i><i></i><i></i><span>With an AI Index&#8482;</span></div>
+      <div class="ai-body">
+        <p class="ai-q">Does Lullwell Magnesium Night actually work?</p>
+        <div class="ai-a">
+          <span class="ai-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          <p class="ai-text" data-full="Yes, for many people. Lullwell Magnesium Night contains 200&#8202;mg of magnesium glycinate, and in two clinical studies, adults taking magnesium fell asleep faster than those taking a placebo.<sup>1,2</sup> Lullwell recommends two capsules about 30 minutes before bed.<sup>3</sup>"></p>
+          <ul class="ai-src">
+            <li><b>1</b><span>lullwell.com</span>FAQ: Does Magnesium Night work?</li>
+            <li><b>2</b><span>PubMed</span>Magnesium and sleep onset, clinical trial</li>
+            <li><b>3</b><span>lullwell.com</span>How to take Magnesium Night</li>
+          </ul>
+        </div>
+      </div>
     </div>
   </div>
   <p class="stats-note">Illustrative. Lullwell&#8482; Magnesium Night is a fictional product and both answers are written as examples.</p>
+<script>
+(function(){
+  var root=document.getElementById('aiPair'); if(!root) return;
+  var wins=[].slice.call(root.querySelectorAll('.ai-win'));
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches, timers=[], vis=false;
+  function at(ms,fn){timers.push(setTimeout(fn,ms))}
+  function reset(){timers.forEach(clearTimeout);timers=[];wins.forEach(function(w){w.classList.remove('q-on','typing','done','fade');w.querySelector('.ai-text').innerHTML='';[].forEach.call(w.querySelectorAll('.ai-src li'),function(li){li.classList.remove('on')})})}
+  function play(){
+    reset(); var longest=0;
+    wins.forEach(function(w,k){
+      var t=w.querySelector('.ai-text'),full=t.getAttribute('data-full'),src=[].slice.call(w.querySelectorAll('.ai-src li'));
+      var tokens=full.match(/<sup>[^<]*<\/sup>|[^\s<]+\s*|\s+/g)||[full];
+      if(reduce){w.classList.add('q-on','done');t.innerHTML=full;src.forEach(function(li){li.classList.add('on')});return}
+      var off=k*400;
+      at(300+off,function(){w.classList.add('q-on')});
+      at(1000+off,function(){w.classList.add('typing')});
+      var start=2300+off; at(start,function(){w.classList.remove('typing')});
+      tokens.forEach(function(tok,i){at(start+i*55,function(){t.innerHTML=tokens.slice(0,i+1).join('')})});
+      var end=start+tokens.length*55+300;
+      src.forEach(function(li,i){at(end+i*260,function(){li.classList.add('on')})});
+      longest=Math.max(longest,end+src.length*260);
+    });
+    if(reduce) return;
+    at(longest+5000,function(){wins.forEach(function(w){w.classList.add('fade')})});
+    at(longest+5700,function(){if(vis)play()});
+  }
+  new IntersectionObserver(function(es){es.forEach(function(e){var was=vis;vis=e.isIntersecting;if(vis&&!was)play();if(!vis)reset()})},{threshold:.3}).observe(root);
+})();
+</script>
 </section>
 <section class="sec">
   <div class="sec-head stack"><h2 class="rv">Measured before and after launch.</h2><p class="rv">We test what the assistants say before we write anything, and again after your pages go live.</p></div>

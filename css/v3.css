@@ -776,3 +776,27 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
   .mm-places{grid-template-columns:1fr!important}
   .mm-places>div{min-height:0!important;justify-content:flex-start!important;gap:10px!important}
 }
+
+/* ===== Phones: smaller type overall, and side-by-side where it reads well ===== */
+@media(max-width:900px){
+  html{font-size:14px}
+  .sec-head h2,.h2,.split .big,h2.big{font-size:1.75rem!important}
+  .end h2,.needs h2{font-size:2rem!important}
+  .sec-head>p{font-size:1.02rem!important}
+  .ph .lede,.ph.grad .wm-h1+.lede{font-size:1.1rem!important}
+  /* numbers side by side */
+  .en-res{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:14px!important}
+  .en-res img{grid-column:1/-1;height:30px!important;justify-self:start}
+  .en-res b{font-size:1.9rem!important}
+  .en-res span{font-size:.82rem!important}
+  .stats.c-nums{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:14px!important}
+  .stats.c-nums b{font-size:1.9rem!important}
+  .stats.c-nums span{font-size:.82rem!important}
+  .sc-grid.five{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  .sc-grid.five>div{padding:18px!important}
+  .sc-grid.five h3{font-size:1.05rem!important}
+  .sc-grid.five p,.sc-grid.five blockquote{font-size:.9rem!important}
+  .outs{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  .out{padding:18px!important}.out h3{font-size:1.05rem!important}.out p{font-size:.88rem!important}
+  .lr-vs b{font-size:1.25rem!important}
+}

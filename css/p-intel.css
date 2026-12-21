@@ -322,3 +322,13 @@
 @media(max-width:900px){.ai-demo{grid-template-columns:1fr}.ai-q{max-width:92%}}
 .ai-body{transition:opacity .6s var(--ease)}
 .ai-win.fade .ai-body{opacity:0}
+/* AI Index before/after: two assistant windows answering the same question */
+.ai-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,1.6vw,28px)}
+.ai-win.ba .ai-body{min-height:clamp(380px,28vw,500px)}
+.ai-win.ba .ai-bar span{color:#8a8d96}
+.ai-win.ba.after .ai-bar span{color:#4f7f8e}
+.ai-win.ba:not(.after) .ai-text{color:#55585f}
+.ai-src.weak b{background:#c4c6cc!important}
+.ai-win.ba .ai-q{background:#ececf0;color:var(--ink)}
+@media(max-width:900px){.ai-pair{grid-template-columns:1fr}.ai-win.ba .ai-body{min-height:0}}
+.ai-win{color:var(--ink)}.ai-src li{color:var(--ink)}
