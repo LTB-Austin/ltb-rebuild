@@ -763,3 +763,16 @@ p,blockquote,li,dd,.lede{text-wrap:pretty!important}
   .nav .dd a.dd-top{display:block;font-weight:600!important;padding-left:0!important}
 }
 @media(max-width:900px){.nav .dd.dd-wide>div a.dd-top,.nav .dd>div a.dd-top{padding-left:0!important;margin-bottom:6px}}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+@media(max-width:900px){.cd-spot .r{display:none}.cd-spot p{margin-bottom:22px}}
+/* Phones: buttons that sit beside a section heading on desktop move to the end of that section,
+   so they never land between the heading and its content. */
+@media(max-width:900px){
+  .sec:has(>.sec-head>a.btn){display:flex;flex-direction:column}
+  .sec:has(>.sec-head>a.btn)>.sec-head{display:contents}
+  .sec:has(>.sec-head>a.btn)>.sec-head>h2{margin-bottom:28px}
+  .sec:has(>.sec-head>a.btn)>.sec-head>p{margin:-14px 0 28px}
+  .sec-head>a.btn{order:99;align-self:flex-start;margin-top:28px}
+  .mm-places{grid-template-columns:1fr!important}
+  .mm-places>div{min-height:0!important;justify-content:flex-start!important;gap:10px!important}
+}

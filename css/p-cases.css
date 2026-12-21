@@ -225,3 +225,4 @@
   .cs-track .cs-card{flex:0 0 80vw;scroll-snap-align:start}
 }
 @media(prefers-reduced-motion:reduce){.cs-rail{overflow-x:auto}.cs-track{animation:none}.cs-track>.cs-dup{display:none}}
+@media(max-width:900px){.cs-rail{margin-left:calc(var(--pad)*-1)!important;margin-right:calc(var(--pad)*-1)!important;scroll-padding-left:var(--pad)}.cs-track{padding:0 var(--pad)!important}}
