@@ -800,3 +800,7 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
   .out{padding:18px!important}.out h3{font-size:1.05rem!important}.out p{font-size:.88rem!important}
   .lr-vs b{font-size:1.25rem!important}
 }
+/* Homepage hero: shorter, so the client logos and the engine start to show above the fold */
+.hero{min-height:min(74svh,800px)!important}
+.hero-main{padding-bottom:clamp(30px,3.6vw,64px)!important}
+@media(max-width:900px){.hero{min-height:72svh!important}}
