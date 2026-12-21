@@ -74,3 +74,23 @@
     avail-=sibs;var w=h.scrollWidth;if(w>avail&&avail>50){h.style.fontSize=(parseFloat(cs.fontSize)*avail/w*0.985)+'px'}})}
   fitHeads();addEventListener('resize',fitHeads);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fitHeads);
 })();
+
+/* Phone menu: Science Marketing Engine and About open as dropdowns instead of showing every link at once */
+(function(){
+  var mq=window.matchMedia('(max-width:900px)');
+  [].forEach.call(document.querySelectorAll('.nav li.has-dd'),function(li){
+    var a=li.querySelector(':scope > a'), dd=li.querySelector('.dd'); if(!a||!dd) return;
+    // keep the parent page reachable from inside the dropdown
+    var first=document.createElement('a'); first.href=a.getAttribute('href'); first.className='dd-top';
+    first.textContent=/engine/.test(first.href)?'Overview':'About us';
+    var host=dd.querySelector(':scope > div')||dd; host.insertBefore(first,host.firstChild);
+    a.setAttribute('aria-expanded','false');
+    a.addEventListener('click',function(e){
+      if(!mq.matches) return;
+      e.preventDefault();
+      var open=!li.classList.contains('open');
+      [].forEach.call(document.querySelectorAll('.nav li.has-dd.open'),function(o){o.classList.remove('open');o.querySelector(':scope > a').setAttribute('aria-expanded','false')});
+      if(open){li.classList.add('open');a.setAttribute('aria-expanded','true')}
+    });
+  });
+})();

@@ -752,3 +752,14 @@ p,blockquote,li,dd,.lede{text-wrap:pretty!important}
 .qx{align-items:stretch}.qx-card{position:relative;top:auto;min-height:0}
 .hero-row,.end-row{align-items:center!important}.hero-row p,.end-row p{padding-bottom:0!important;margin:0!important}
 @media(max-width:900px){.sec.tight.about-top,.about-top{padding-top:120px!important}}
+/* Phone menu dropdowns */
+.nav .dd a.dd-top{display:none}
+@media(max-width:900px){
+  .nav li.has-dd>a{display:flex!important;align-items:center;justify-content:space-between;gap:12px}
+  .nav li.has-dd>a::after{display:inline-block!important;width:9px;height:9px;margin-left:12px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-3px) rotate(45deg);transition:transform .3s ease}
+  .nav li.has-dd.open>a::after{transform:translateY(2px) rotate(-135deg)}
+  .nav li.has-dd .dd{display:none!important}
+  .nav li.has-dd.open .dd{display:block!important;padding:4px 0 8px!important}
+  .nav .dd a.dd-top{display:block;font-weight:600!important;padding-left:0!important}
+}
+@media(max-width:900px){.nav .dd.dd-wide>div a.dd-top,.nav .dd>div a.dd-top{padding-left:0!important;margin-bottom:6px}}
