@@ -751,3 +751,4 @@ p,blockquote,li,dd,.lede{text-wrap:pretty!important}
 }
 .qx{align-items:stretch}.qx-card{position:relative;top:auto;min-height:0}
 .hero-row,.end-row{align-items:center!important}.hero-row p,.end-row p{padding-bottom:0!important;margin:0!important}
+@media(max-width:900px){.sec.tight.about-top,.about-top{padding-top:120px!important}}
