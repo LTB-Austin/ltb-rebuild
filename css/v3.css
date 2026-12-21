@@ -804,3 +804,4 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 .hero{min-height:min(74svh,800px)!important}
 .hero-main{padding-bottom:clamp(30px,3.6vw,64px)!important}
 @media(max-width:900px){.hero{min-height:72svh!important}}
+.engine-head .sme{height:auto!important;width:min(100%,calc(3.5vw * 18.45))!important;max-width:100%}@media(max-width:900px){.engine-head .sme{width:100%!important}}
