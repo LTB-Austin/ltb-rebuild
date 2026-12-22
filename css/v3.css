@@ -821,3 +821,10 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 .qx-go{font-size:.92rem!important;padding:14px 24px!important}
 .qx-list button{font-size:clamp(1.1rem,1.35vw,1.6rem)!important}
 @media(max-width:900px){.qx-list button{font-size:1.15rem!important}.qx-inline{font-size:1.05rem!important}}
+/* Question explorer card: content centred in the tile, larger type */
+.qx-card{justify-content:center!important;align-items:center!important;text-align:center!important;gap:clamp(16px,1.6vw,28px)!important;padding:clamp(36px,4vw,72px)!important}
+.qx-card>*{max-width:34ch}
+.qx-card .qx-q{max-width:22ch;font-size:clamp(1.9rem,2.8vw,3.5rem)!important;text-wrap:balance}
+.qx-card .qx-a{max-width:36ch;font-size:clamp(1.25rem,1.6vw,1.95rem)!important;text-wrap:pretty}
+.qx-card .qx-go{margin-top:clamp(6px,1vw,16px)!important;align-self:center!important}
+.qx-card .qx-bar{max-width:none}
