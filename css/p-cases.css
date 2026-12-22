@@ -232,3 +232,9 @@
   .cs-stats b{font-size:2.4rem!important}
   .cs-stats strong{font-size:1rem!important}.cs-stats span{font-size:.85rem!important}
 }
+/* Case Studies: more cases load in under the list */
+.wx-more{display:none!important}
+.wx-more.show{display:grid!important;animation:wxin .5s ease both}
+@keyframes wxin{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.wx-loadmore{display:flex;justify-content:center;padding-top:clamp(20px,2vw,36px)}
+@media(max-width:900px){.wx-more.show{display:grid!important}}

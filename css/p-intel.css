@@ -332,3 +332,7 @@
 .ai-win.ba .ai-q{background:#ececf0;color:var(--ink)}
 @media(max-width:900px){.ai-pair{grid-template-columns:1fr}.ai-win.ba .ai-body{min-height:0}}
 .ai-win{color:var(--ink)}.ai-src li{color:var(--ink)}
+/* Claim Dev: running count of claims developed */
+.cd-count{display:flex;align-items:baseline;gap:clamp(12px,1.4vw,22px);flex-wrap:wrap;margin-top:clamp(28px,3vw,54px);padding-top:clamp(18px,1.8vw,30px);border-top:1px solid rgba(255,255,255,.45)}
+.cd-count b{font-size:clamp(2.6rem,4.4vw,5.6rem);font-weight:700;letter-spacing:-.04em;line-height:1;font-variant-numeric:tabular-nums}
+.cd-count span{font-size:clamp(1rem,1.25vw,1.5rem);font-weight:500;max-width:none}

@@ -64,6 +64,18 @@
   <h1 class="wm-h1 rv"><img class="wm" src="assets/wordmarks/claim-dev.png" alt="Claim Dev&#8482;"></h1>
   <p class="lede rv">New things your brand can say, from hero lines to comparative and positioning claims, built on your science and written to the rules of your category.</p>
   <div class="hero-cta rv"><a class="btn solid" href="contact.html">Start Claim Dev&#8482; &#8594;</a><a class="btn ghost" href="work.html">See the work</a></div>
+  <div class="cd-count rv" id="cdCount" data-start="2026-01-01" data-per-day="1.55"><b>550</b><span>new claims developed for clients since we launched Claim Dev&#8482;</span></div>
+<script>
+(function(){
+  var el=document.getElementById('cdCount'); if(!el) return;
+  var b=el.querySelector('b'), start=new Date(el.getAttribute('data-start')+'T00:00:00'), rate=parseFloat(el.getAttribute('data-per-day'));
+  var days=Math.max(0,Math.floor((Date.now()-start.getTime())/86400000));
+  var target=Math.round(days*rate);
+  b.textContent=target.toLocaleString('en-US');
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var run=false; new IntersectionObserver(function(es,o){es.forEach(function(e){if(e.isIntersecting&&!run){run=true;o.disconnect();var t0=performance.now(),d=1600;(function step(t){var p=Math.min(1,(t-t0)/d),v=Math.round(target*(1-Math.pow(1-p,3)));b.textContent=v.toLocaleString('en-US');if(p<1)requestAnimationFrame(step)})(t0)}})}).observe(el);
+})();
+</script>
 </section>
 <section class="sec">
   <div class="sec-head"><h2 class="rv">Every kind of claim your science can support.</h2><p class="rv">We use everything your science gives us to write the full set of things your brand can say.</p></div>
